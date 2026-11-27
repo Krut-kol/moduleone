@@ -1,0 +1,232 @@
+Script started on 2026-11-27 17:24:31+00:00 [TERM="xterm" TTY="/dev/pts/0" COLUMNS="189" LINES="49"]
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# ls
+[?2004l[0m[01;34metc_backup[0m       [01;31metc_backup_7zip.7z[0m        [01;34metc_backup_gzip[0m         practice2_eltex-pg1-v18_part1.log  practice2_eltex-pg1-v18_part3.log
+[01;34metc_backup_7zip[0m  [01;31metc_backup_bzip2.tar.bz2[0m  [01;31metc_backup_gzip.tar.gz[0m  practice2_eltex-pg1-v18_part2.log
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# lsexit[2Plsexitawk '/^Start-Date: /{sd=substr($0,13);cmd="";ed=""} /^Commandline: /{cmd=substr($0,14)} /^End-Date: /{ed=substr($0,11);printf "Commandline: %s ; Start-Date: %s ; End-Date: %s\n",cmd,sd,ed}' /var/log/apt/history.log[Awc -l /var/log/kern.log[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pdmesg | grep -i kernelawk -F: 'NR==FNR{g[$3]=$1;n=split($4,m,",");for(i=1;i<=n;i++)e[m[i]]=e[m[i]]" "$1;next} $7=="/usr/sbin/nologin"{print $3", "$1", "g[$4]e[$1]}' /etc/group /etc/passwd | sort -t, -k1,1nr[A]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# cat practice2_eltex-pg1-v18_part2.log [K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls[Kexitscript -q -a practice2_eltex-pg1-v18_part2.log [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cq[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[9Pcat[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls[Kexitawk '{src=$3; sub(/:$/, "", src); $1=$2=$3=""; sub(/^[\t]+/, ""); print src "\t" $0}' /var/log/auth.log | sed -E 's/^([^[]*)\[[0-9]+\]/\1/' | cut -f1 | sort | uniq -c | awk '{print $1, $2}' | sort -k1,1nr -k2,2[Acat practice2_eltex-pg1-v18_part2.log [K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cawk '{src=$3; sub(/:$/, "", src); $1=$2=$3=""; sub(/^[\t]+/, ""); print src "\t" $0}' /var/log/auth.log | sed -E 's/^([^[]*)\[[0-9]+\]/\1/' | cut -f1 | sort | uniq -c | awk '{print $1, $2}' | sort -k1,1nr -k2,2[Aexit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Plscat practice2_eltex-pg1-v18_part2.log [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[9@sqript -q -a[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cc[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[K[2Plscat practice2_eltex-pg1-v18_part2.log [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cawk -F: 'NR==FNR{g[$3]=$1;n=split($4,m,",");for(i=1;i<=n;i++)e[m[i]]=e[m[i]]" "$1;next} $7=="/usr/sbin/nologin"{print $3", "$1", "g[$4]e[$1]}' /etc/group /etc/passwd | sort -t, -k1,1nr[A]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# dmesg | grep -i kernel[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cwc -l /var/log/kern.logawk '/^Start-Date: /{sd=substr($0,13);cmd="";ed=""} /^Commandline: /{cmd=substr($0,14)} /^End-Date: /{ed=substr($0,11);printf "Commandline: %s ; Start-Date: %s ; End-Date: %s\n",cmd,sd,ed}' /var/log/apt/history.log[Aexit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Plsexit[2Pls[Klsexit[2Plsexitawk '/^Start-Date: /{sd=substr($0,13);cmd="";ed=""} /^Commandline: /{cmd=substr($0,14)} /^End-Date: /{ed=substr($0,11);printf "Commandline: %s ; Start-Date: %s ; End-Date: %s\n",cmd,sd,ed}' /var/log/apt/history.log[Awc -l /var/log/kern.log[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pdmesg | grep -i kernelawk -F: 'NR==FNR{g[$3]=$1;n=split($4,m,",");for(i=1;i<=n;i++)e[m[i]]=e[m[i]]" "$1;next} $7=="/usr/sbin/nologin"{print $3", "$1", "g[$4]e[$1]}' /etc/group /etc/passwd | sort -t, -k1,1nr[A]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# cat practice2_eltex-pg1-v18_part2.log [K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cawk -F: 'NR==FNR{g[$3]=$1;n=split($4,m,",");for(i=1;i<=n;i++)e[m[i]]=e[m[i]]" "$1;next} $7=="/usr/sbin/nologin"{print $3", "$1", "g[$4]e[$1]}' /etc/group /etc/passwd | sort -t, -k1,1nr[A]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# dmesg | grep -i kernel[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cwc -l /var/log/kern.logawk '/^Start-Date: /{sd=substr($0,13);cmd="";ed=""} /^Commandline: /{cmd=substr($0,14)} /^End-Date: /{ed=substr($0,11);printf "Commandline: %s ; Start-Date: %s ; End-Date: %s\n",cmd,sd,ed}' /var/log/apt/history.log[Aexit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Plsexit[2Pls[Klsexit[2Plsexit[2Plsexit[2Pls[Kgit confin[K[Kif[Kg =[Kuser.name = [K[K[K[K[K[K[K[K[K[K[K[K--global user.name =[K"Krut-kol"
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# git config --global user.name "Krut-kol"[1P "Krut-kol"[1P "Krut-kol"[1P "Krut-kol"[1P "Krut-kol"e "Krut-kol"m "Krut-kol"a "Krut-kol"i "Krut-kol"l "Krut-kol"[C[C[C[C[C[C[C[C[C[C[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"d"y"a"g"e"r"[1P"g"@"g"m"a"i"l"."c"o"m"[C
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# git config --global user.email "dyageg@gmail.com"[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K init.da[KefaultBranch main
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# git config --global init.defaultBranch main[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kssh-keygen -t ed25519 -f ~/.ssh/Krut-kol
+[?2004lGenerating public/private ed25519 key pair.
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /root/.ssh/Krut-kol
+Your public key has been saved in /root/.ssh/Krut-kol.pub
+The key fingerprint is:
+SHA256:IdWiZfGYk7nrYjmsYoYF5AbBwvFQT70cNqogZrTyKm0 root@eltex-practice2-pg1-v18
+The key's randomart image is:
++--[ED25519 256]--+
+|++o. .. oo       |
+|o=o o  *+*.      |
+|* .. .=+@..      |
+|+B   ..+ +       |
+|*o. .   S        |
+|  o.     .       |
+| =   . ..        |
+|+ E   *.         |
+|.+ ..o o.        |
++----[SHA256]-----+
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# gh auth login
+[?2004l7[?25l8[0G[2K[0;1;92m? [0m[0;1;99mWhat account do you want to log into?[0m  [0;36m[Use arrows to move, type to filter][0m
+[0;1;36m> GitHub.com[0m
+[0;39m  GitHub Enterprise Server[0m
+7[1A[0G[1A[0G8[0G[2K[1A[0G[2K[1A[0G[2K[1A[0G[2K[0;1;92m? [0m[0;1;99mWhat account do you want to log into?[0m  [0;36m[Use arrows to move, type to filter][0m
+[0;39m  GitHub.com[0m
+[0;1;36m> GitHub Enterprise Server[0m
+7[1A[0G8[0G[2K[1A[0G[2K[1A[0G[2K[1A[0G[2K[0;1;92m? [0m[0;1;99mWhat account do you want to log into?[0m  [0;36m[Use arrows to move, type to filter][0m
+[0;1;36m> GitHub.com[0m
+[0;39m  GitHub Enterprise Server[0m
+7[1A[0G[1A[0G8[?25h8[0G[2K[1A[0G[2K[1A[0G[2K[1A[0G[2K[0;1;92m? [0m[0;1;99mWhat account do you want to log into?[0m[0;36m GitHub.com[0m
+7[?25l8[0G[2K[0;1;92m? [0m[0;1;99mWhat is your preferred protocol for Git operations on this host?[0m  [0;36m[Use arrows to move, type to filter][0m
+[0;1;36m> HTTPS[0m
+[0;39m  SSH[0m
+7[1A[0G[1A[0G8[0G[2K[1A[0G[2K[1A[0G[2K[1A[0G[2K[0;1;92m? [0m[0;1;99mWhat is your preferred protocol for Git operations on this host?[0m  [0;36m[Use arrows to move, type to filter][0m
+[0;39m  HTTPS[0m
+[0;1;36m> SSH[0m
+7[1A[0G8[?25h8[0G[2K[1A[0G[2K[1A[0G[2K[1A[0G[2K[0;1;92m? [0m[0;1;99mWhat is your preferred protocol for Git operations on this host?[0m[0;36m SSH[0m
+7[?25l8[0G[2K[0;1;92m? [0m[0;1;99mUpload your SSH public key to your GitHub account?[0m  [0;36m[Use arrows to move, type to filter][0m
+[0;1;36m> /root/.ssh/Krut-kol.pub[0m
+[0;39m  Skip[0m
+7[1A[0G[1A[0G8[?25h8[0G[2K[1A[0G[2K[1A[0G[2K[1A[0G[2K[0;1;92m? [0m[0;1;99mUpload your SSH public key to your GitHub account?[0m[0;36m /root/.ssh/Krut-kol.pub[0m
+[0G[2K[0;1;92m? [0m[0;1;99mTitle for your SSH key: [0m[0;39m(GitHub CLI) [0m[?25l[?25l7[999;999f[6n8[?25h[6neltex-pg2[1D[0K[1D[0K[1D[0Kpractice2-pgX-vY[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1D[1B[0G[1A[?25h[0G[2K[0;1;92m? [0m[0;1;99mTitle for your SSH key: [0m[0;36meltex-practice2-pgX-vY[0m
+7[?25l8[0G[2K[0;1;92m? [0m[0;1;99mHow would you like to authenticate GitHub CLI?[0m  [0;36m[Use arrows to move, type to filter][0m
+[0;1;36m> Login with a web browser[0m
+[0;39m  Paste an authentication token[0m
+7[1A[0G[1A[0G8[?25h8[0G[2K[1A[0G[2K[1A[0G[2K[1A[0G[2K[0;1;92m? [0m[0;1;99mHow would you like to authenticate GitHub CLI?[0m[0;36m Login with a web browser[0m
+
+[0;33m![0m First copy your one-time code: [0;1;39mA1A9-FB91[0m
+[0;1;39mPress Enter[0m to open github.com in your browser... A1A9-FB91         
+[0;31m![0m Failed opening a web browser at https://github.com/login/device
+  exec: "xdg-open,x-www-browser,www-browser,wslview": executable file not found in $PATH
+  Please try entering the URL in your browser manually
+[0;32m✓[0m Authentication complete.
+- gh config set -h github.com git_protocol ssh
+[0;32m✓[0m Configured git protocol
+[0;33m![0m Authentication credentials saved in plain text
+[0;32m✓[0m Uploaded the SSH key to your GitHub account: [0;1;39m/root/.ssh/Krut-kol.pub[0m
+[0;32m✓[0m Logged in as [0;1;39mKrut-kol[0m
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# 
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# gh ua[K[Kauth setup-git --hostname github.com
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# gh u[Kauth status
+[?2004l[0;1;39mgithub.com[0m
+  [0;32m✓[0m Logged in to github.com account [0;1;39mKrut-kol[0m (/root/.config/gh/hosts.yml)
+  - Active account: [0;1;39mtrue[0m
+  - Git operations protocol: [0;1;39mssh[0m
+  - Token: [0;1;39mgho_************************************[0m
+  - Token scopes: [0;1;39m'admin:public_key', 'gist', 'read:org', 'repo'[0m
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# git repo vre[K[K[Kcreate --public mo[K[Kmodule1[Kone[K[K[K[K[K[K[K[K[Kfir[K[K[Kmoduleone
+[?2004lgit: 'repo' is not a git command. See 'git --help'.
+
+The most similar commands are
+	grep
+	reflog
+	remote
+	repack
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# git repo create --public moduleone[C[C[1P[1P[1@р[C[1P[1@р[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lgр: command not found
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# gр repo create --public moduleone[1P[1@р[1P[1@h[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[0;32m✓[0m Created repository Krut-kol/moduleone on GitHub
+  https://github.com/Krut-kol/moduleone
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# mkdir ~/moduleone && cd ~/moduleone
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# echo "#ре[K[Kрепо[Kохито[K[K[K[Kзиторий созданный по заданию 1 м[K[K[K2-ой практики 1 модуля" >> README.md
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# lsw[K
+[?2004lREADME.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git init
+[?2004lInitialized empty Git repository in /root/moduleone/.git/
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# ls
+[?2004lREADME.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# ls -a
+[?2004l[0m[01;34m.[0m  [01;34m..[0m  [01;34m.git[0m  README.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git add README.md
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git commit -m "first commit"
+[?2004l[main (root-commit) bc196ba] first commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git branch -M main
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git rer[Kmote add origin [7mhttps://github.com/Krut-kol/[27mhttps://github.com/Krut-kol/[Cmodulee[Kone.git
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# gt[Kit status
+[?2004lOn branch main
+nothing to commit, working tree clean
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git push -u origin main
+[?2004lEnumerating objects: 3, done.
+Counting objects:  33% (1/3)Counting objects:  66% (2/3)Counting objects: 100% (3/3)Counting objects: 100% (3/3), done.
+Delta compression using up to 2 threads
+Compressing objects:  50% (1/2)Compressing objects: 100% (2/2)Compressing objects: 100% (2/2), done.
+Writing objects:  33% (1/3)Writing objects:  66% (2/3)Writing objects: 100% (3/3)Writing objects: 100% (3/3), 291 bytes | 291.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/Krut-kol/moduleone.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# mkdir -p module1/task1
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# mkdir -p module1/task1[1P module1/task1[1P module1/task1[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K2
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# mkdir  module1/task2[K3
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# exit
+[?2004lexit
+
+Script done on 2026-11-27 19:00:06+00:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-11-27 19:13:46+00:00 [TERM="xterm" TTY="/dev/pts/0" COLUMNS="189" LINES="49"]
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# cd moduleone/
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# ls
+[?2004l[0m[01;34mmodule1[0m  README.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# cd module1/
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1root@eltex-practice2-pg1-v18:~/moduleone/module1# ls
+[?2004l[0m[01;34mtask1[0m  [01;34mtask2[0m  [01;34mtask3[0m
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1root@eltex-practice2-pg1-v18:~/moduleone/module1# cd task2/
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1/task2root@eltex-practice2-pg1-v18:~/moduleone/module1/task2# ls
+[?2004leltex-pg1-v18_part2.log
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1/task2root@eltex-practice2-pg1-v18:~/moduleone/module1/task2# cd ..
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1root@eltex-practice2-pg1-v18:~/moduleone/module1# cd ..[3Plscd task2/[K[K3/
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1/task3root@eltex-practice2-pg1-v18:~/moduleone/module1/task3# ls
+[?2004leltex-pg1-v18_part3_gt20M.log  eltex-pg1-v18_part3.log
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1/task3root@eltex-practice2-pg1-v18:~/moduleone/module1/task3# cd ..
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1root@eltex-practice2-pg1-v18:~/moduleone/module1# cd ..
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git add.[K .
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mnew file:   module1/task2/eltex-pg1-v18_part2.log[m
+	[32mnew file:   module1/task3/eltex-pg1-v18_part3.log[m
+	[32mnew file:   module1/task3/eltex-pg1-v18_part3_gt20M.log[m
+
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git cc[Kommit "Отчт[Kёты практики 1"
+[?2004lerror: pathspec 'Отчёты практики 1' did not match any file(s) known to git
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git commit "Отчёты практики 1"[C[C[1@ [1@-[1@m[C[1@ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[main 4399234] Отчёты практики 1
+ 3 files changed, 155 insertions(+)
+ create mode 100644 module1/task2/eltex-pg1-v18_part2.log
+ create mode 100644 module1/task3/eltex-pg1-v18_part3.log
+ create mode 100644 module1/task3/eltex-pg1-v18_part3_gt20M.log
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git commit -m  "Отчёты практики 1"[Kgit push
+[?2004lEnumerating objects: 9, done.
+Counting objects:  11% (1/9)Counting objects:  22% (2/9)Counting objects:  33% (3/9)Counting objects:  44% (4/9)Counting objects:  55% (5/9)Counting objects:  66% (6/9)Counting objects:  77% (7/9)Counting objects:  88% (8/9)Counting objects: 100% (9/9)Counting objects: 100% (9/9), done.
+Delta compression using up to 2 threads
+Compressing objects:  12% (1/8)Compressing objects:  25% (2/8)Compressing objects:  37% (3/8)Compressing objects:  50% (4/8)Compressing objects:  62% (5/8)Compressing objects:  75% (6/8)Compressing objects:  87% (7/8)Compressing objects: 100% (8/8)Compressing objects: 100% (8/8), done.
+Writing objects:  12% (1/8)Writing objects:  25% (2/8)Writing objects:  37% (3/8)Writing objects:  50% (4/8)Writing objects:  62% (5/8)Writing objects:  75% (6/8)Wripdf файла со скриншотами не было на сервере 1 практики, ибо делался он отдельно, загрузил его через add files на гитхабе, и для подтягивания его в локальную папку сделал git pull
+ting objects:  87% (7/8)Writing objects: 100% (8/8)Writing objects: 100% (8/8), 3.10 KiB | 3.10 MiB/s, done.
+Total 8 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/Krut-kol/moduleone.git
+   bc196ba..4399234  main -> main
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# св[K[Kcd
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# mkdir ~/moduleone[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kcd /[Kmoduleone/
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# git pull
+[?2004lremote: Enumerating objects: 7, done.[K
+remote: Counting objects:  14% (1/7)[Kremote: Counting objects:  28% (2/7)[Kremote: Counting objects:  42% (3/7)[Kremote: Counting objects:  57% (4/7)[Kremote: Counting objects:  71% (5/7)[Kremote: Counting objects:  85% (6/7)[Kremote: Counting objects: 100% (7/7)[Kremote: Counting objects: 100% (7/7), done.[K
+remote: Compressing objects:  25% (1/4)[Kremote: Compressing objects:  50% (2/4)[Kremote: Compressing objects:  75% (3/4)[Kremote: Compressing objects: 100% (4/4)[Kremote: Compressing objects: 100% (4/4), done.[K
+Unpacking objects:  20% (1/5)Unpacking objects:  40% (2/5)Unpacking objects:  60% (3/5)Unpacking objects:  80% (4/5)remote: Total 5 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)[K
+Unpacking objects: 100% (5/5)Unpacking objects: 100% (5/5), 325.58 KiB | 1.15 MiB/s, done.
+From https://github.com/Krut-kol/moduleone
+   4399234..512c2a7  main       -> origin/main
+Updating 4399234..512c2a7
+Fast-forward
+ "module1/task1/\320\240\320\260\320\267\320\264\320\265\320\273 1.pdf" | Bin [31m0[m -> [32m498094[m bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 "module1/task1/\320\240\320\260\320\267\320\264\320\265\320\273 1.pdf"
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# ls
+[?2004l[0m[01;34mmodule1[0m  README.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# cd module1/
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1root@eltex-practice2-pg1-v18:~/moduleone/module1# cd task1
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1/task1root@eltex-practice2-pg1-v18:~/moduleone/module1/task1# ls
+[?2004l'Раздел 1.pdf'
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module1/task1root@eltex-practice2-pg1-v18:~/moduleone/module1/task1# cd
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# ecgt[Ko[K[K[Kcho "В[Kpdf файла со скрни[K[Kиншотами не было на сервера[Kе 1 практики, ибо делался он отдл[Kельно, по[K[Kпотому я загру[K[K[K[K[K[K[K[K[K[K[K[K[K[Kзагрузил его через dad[K[K[Kadd files на гитхабе, и подтяг[Kну[K[K[K[K[K[K[Kдля подтягивания его в лока льную папку сделал git pull" >> practice2_eltex-pg1-v18_part3.log 
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# mkdir ~/moduleone/[K_cloe[Kne $[K&&cd [K[K [K[K cd ~/moduleone/[K_cloen[K[Kne
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone_cloneroot@eltex-practice2-pg1-v18:~/moduleone_clone# git clon[Kne [7mhttps://github.com/[27mhttps://github.com/Krut-kol/moduleone.git .
+[?2004lCloning into '.'...
+remote: Enumerating objects: 16, done.[K
+remote: Counting objects:   6% (1/16)[Kremote: Counting objects:  12% (2/16)[Kremote: Counting objects:  18% (3/16)[Kremote: Counting objects:  25% (4/16)[Kremote: Counting objects:  31% (5/16)[Kremote: Counting objects:  37% (6/16)[Kremote: Counting objects:  43% (7/16)[Kremote: Counting objects:  50% (8/16)[Kremote: Counting objects:  56% (9/16)[Kremote: Counting objects:  62% (10/16)[Kremote: Counting objects:  68% (11/16)[Kremote: Counting objects:  75% (12/16)[Kremote: Counting objects:  81% (13/16)[Kremote: Counting objects:  87% (14/16)[Kremote: Counting objects:  93% (15/16)[Kremote: Counting objects: 100% (16/16)[Kremote: Counting objects: 100% (16/16), done.[K
+remote: Compressing objects:   7% (1/14)[Kremote: Compressing objects:  14% (2/14)[Kremote: Compressing objects:  21% (3/14)[Kremote: Compressing objects:  28% (4/14)[Kremote: Compressing objects:  35% (5/14)[Kremote: Compressing objects:  42% (6/14)[Kremote: Compressing objects:  50% (7/14)[Kremote: Compressing objects:  57% (8/14)[Kremote: Compressing objects:  64% (9/14)[Kremote: Compressing objects:  71% (10/14)[Kremote: Compressing objects:  78% (11/14)[Kremote: Compressing objects:  85% (12/14)[Kremote: Compressing objects:  92% (13/14)[Kremote: Compressing objects: 100% (14/14)[Kremote: Compressing objects: 100% (14/14), done.[K
+Receiving objects:   6% (1/16)Receiving objects:  12% (2/16)Receiving objects:  18% (3/16)Receiving objects:  25% (4/16)Receiving objects:  31% (5/16)Receiving objects:  37% (6/16)Receiving objects:  43% (7/16)Receiving objects:  50% (8/16)Receiving objects:  56% (9/16)Receiving objects:  62% (10/16)Receiving objects:  68% (11/16)remote: Total 16 (delta 1), reused 10 (delta 0), pack-reused 0 (from 0)[K
+Receiving objects:  75% (12/16)Receiving objects:  81% (13/16)Receiving objects:  87% (14/16)Receiving objects:  93% (15/16)Receiving objects: 100% (16/16)Receiving objects: 100% (16/16), 328.88 KiB | 65.78 MiB/s, done.
+Resolving deltas:   0% (0/1)Resolving deltas: 100% (1/1)Resolving deltas: 100% (1/1), done.
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone_cloneroot@eltex-practice2-pg1-v18:~/moduleone_clone# ls
+[?2004l[0m[01;34mmodule1[0m  README.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone_cloneroot@eltex-practice2-pg1-v18:~/moduleone_clone# git pull
+[?2004lAlready up to date.
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone_cloneroot@eltex-practice2-pg1-v18:~/moduleone_clone# cd
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# mkdir [K[K[K[K[K[Kcd moduleone
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# mkdir module2[K[K[K[K[K[K[K-p module2/task[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kcd
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# ls
+[?2004l[0m[01;34metc_backup[0m       [01;31metc_backup_7zip.7z[0m        [01;34metc_backup_gzip[0m         [01;34mmoduleone[0m        practice2_eltex-pg1-v18_part1.log  practice2_eltex-pg1-v18_part3.log
+[01;34metc_backup_7zip[0m  [01;31metc_backup_bzip2.tar.bz2[0m  [01;31metc_backup_gzip.tar.gz[0m  [01;34mmoduleone_clone[0m  practice2_eltex-pg1-v18_part2.log
+[?2004h]0;root@eltex-practice2-pg1-v18: ~root@eltex-practice2-pg1-v18:~# cd moduleone
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# mkdir -p module2/task1
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# mkdir -p module2/task1[K2
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# mkdir -p module2/task24[K[K4[K3
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# ls
+[?2004l[0m[01;34mmodule1[0m  [01;34mmodule2[0m  README.md
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleoneroot@eltex-practice2-pg1-v18:~/moduleone# cd module2
+[?2004l[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/module2root@eltex-practice2-pg1-v18:~/moduleone/module2# ls
+[?2004l[0m[01;34mtask1[0m  [01;34mtask2[0m  [01;34mtask3[0m
+[?2004h]0;root@eltex-practice2-pg1-v18: ~/moduleone/
